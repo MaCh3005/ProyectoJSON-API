@@ -1,0 +1,37 @@
+[
+  {
+    "name": "pikachu",
+    "id": 25,
+    "types": [
+      "electric"
+    ],
+    "abilities": [
+      "static",
+      "lightning-rod"
+    ]
+  },
+  {
+    "name": "bulbasaur",
+    "id": 1,
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "abilities": [
+      "overgrow",
+      "chlorophyll"
+    ]
+  },
+  {
+    "name": "charizard",
+    "id": 6,
+    "types": [
+      "fire",
+      "flying"
+    ],
+    "abilities": [
+      "blaze",
+      "solar-power"
+    ]
+  }
+]
