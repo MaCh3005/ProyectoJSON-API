@@ -33,5 +33,30 @@
       "blaze",
       "solar-power"
     ]
+  },
+  {
+    "name": "lapras",
+    "id": 131,
+    "types": [
+      "water",
+      "ice"
+    ],
+    "abilities": [
+      "water-absorb",
+      "shell-armor",
+      "hydration"
+    ]
+  },
+  {
+    "name": "eevee",
+    "id": 133,
+    "types": [
+      "normal"
+    ],
+    "abilities": [
+      "run-away",
+      "adaptability",
+      "anticipation"
+    ]
   }
 ]
